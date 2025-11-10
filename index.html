@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>リセットチェックリスト</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="container">
+    <h1>リセットチェックリスト</h1>
+
+    <label><input type="checkbox" class="check"> 取り返そうという欲のみでエントリーしようと（死のうと）していないか</label>
+    <label><input type="checkbox" class="check"> ルール上の損失は妥当な経費である。次に正しい思考で利益を上げるために待つのが戦略</label>
+    <label><input type="checkbox" class="check"> 善く戦う者は勝ち易きに勝つ者なり。攻めるべき局面と守べき局面との見極め</label>
+    <label><input type="checkbox" class="check"> 優位性、合理性、確実性、期待値、時の利を得るまで待つことができるのがプロ</label>
+    <label><input type="checkbox" class="check"> 次に行うトレードをメンターとして、見本のトレードだと教示することができるか</label>
+    <label><input type="checkbox" class="check"> 思考停止は9割の参加者が陥る敗者側への誘惑。考えろ焦るな思考を放棄するな</label>
+
+    <p id="status">❌ 取引禁止！条件未達成！冷静に！</p>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('service-worker.js');
+    }
+  </script>
+</body>
+</html>
